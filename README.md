@@ -1,73 +1,188 @@
-# Welcome to your Lovable project
+# CareFlow - Healthcare Management System
 
-## Project info
+A comprehensive healthcare CRM built with React, TypeScript, and Supabase for managing patients, appointments, medical records, and billing.
 
-**URL**: https://lovable.dev/projects/903bc010-3b13-461d-82dc-dbb6a23e1ae0
+![CareFlow](https://img.shields.io/badge/CareFlow-Healthcare%20CRM-blue)
+![React](https://img.shields.io/badge/React-18.3.1-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8.3-blue)
+![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20DB-green)
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+### 🔐 Authentication
+- **Simple Sign Up/Sign In** - No email confirmation required
+- **Auto-login** after registration
+- **Secure password management**
+- **Session management**
 
-**Use Lovable**
+### 👥 Patient Management
+- Complete patient profiles
+- Medical history tracking
+- Contact information
+- Emergency contacts
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/903bc010-3b13-461d-82dc-dbb6a23e1ae0) and start prompting.
+### 👨‍⚕️ Doctor Management
+- Doctor profiles and specializations
+- Consultation fee management
+- Availability tracking
 
-Changes made via Lovable will be committed automatically to this repo.
+### 📅 Appointment System
+- **Book appointments** with patients and doctors
+- **Real-time scheduling**
+- **Status tracking** (scheduled, completed, cancelled, no-show)
+- **Revenue calculation**
 
-**Use your preferred IDE**
+### 📋 Medical Records
+- Digital medical records
+- Diagnosis tracking
+- Prescription management
+- Lab results storage
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 💰 Billing & Invoicing
+- Generate professional invoices
+- Payment tracking
+- Revenue analytics
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### ⚙️ Settings & Security
+- **Change password** functionality
+- **Sign out other sessions**
+- **Session refresh**
+- **Notification preferences**
 
-Follow these steps:
+## 🛠️ Tech Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- **Frontend**: React 18, TypeScript, Vite
+- **UI Components**: shadcn/ui, Tailwind CSS
+- **Backend**: Supabase (Auth, Database, Real-time)
+- **Routing**: React Router DOM
+- **State Management**: React Query
+- **Icons**: Lucide React
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 📦 Installation
 
-# Step 3: Install the necessary dependencies.
-npm i
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Mandar3696/healthcare-crm-.git
+   cd healthcare-crm-
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables**
+   Create a `.env` file in the root directory:
+   ```env
+   VITE_SUPABASE_URL=your_supabase_url
+   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+   ```
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Open your browser**
+   Navigate to `http://localhost:8080`
+
+## 🚀 Deployment
+
+### Deploy to Vercel (Recommended)
+
+1. **Connect to Vercel**
+   - Go to [vercel.com](https://vercel.com)
+   - Sign up/Login with GitHub
+   - Click "New Project"
+   - Import your GitHub repository
+
+2. **Configure environment variables**
+   - Add your Supabase URL and Anon Key
+   - Deploy!
+
+### Deploy to Netlify
+
+1. **Connect to Netlify**
+   - Go to [netlify.com](https://netlify.com)
+   - Connect your GitHub repository
+   - Set build command: `npm run build`
+   - Set publish directory: `dist`
+
+2. **Add environment variables**
+   - Go to Site Settings > Environment Variables
+   - Add your Supabase credentials
+
+## 📊 Database Schema
+
+The application uses Supabase with the following main tables:
+- `profiles` - User profiles
+- `patients` - Patient information
+- `doctors` - Doctor profiles
+- `appointments` - Appointment scheduling
+- `medical_records` - Medical history
+- `invoices` - Billing information
+
+## 🔧 Development
+
+### Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+### Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── ui/             # shadcn/ui components
+│   ├── AppSidebar.tsx  # Main navigation sidebar
+│   └── ProtectedRoute.tsx # Auth protection
+├── hooks/              # Custom React hooks
+├── integrations/       # External service integrations
+│   └── supabase/       # Supabase client and types
+├── pages/              # Application pages
+│   ├── Auth.tsx        # Authentication
+│   ├── Dashboard.tsx   # Main dashboard
+│   ├── Appointments.tsx # Appointment management
+│   └── ...             # Other pages
+└── lib/                # Utility functions
 ```
 
-**Edit a file directly in GitHub**
+## 🎯 Key Features Demo
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### Quick Start
+1. **Sign Up** with your email and password
+2. **Auto-login** - You'll be redirected to dashboard immediately
+3. **Add Patients** - Create patient profiles
+4. **Add Doctors** - Set up doctor information
+5. **Book Appointments** - Schedule patient visits
+6. **Manage Records** - Track medical history
 
-**Use GitHub Codespaces**
+## 🤝 Contributing
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-## What technologies are used for this project?
+## 📝 License
 
-This project is built with:
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 🙏 Acknowledgments
 
-## How can I deploy this project?
+- [shadcn/ui](https://ui.shadcn.com/) for beautiful UI components
+- [Supabase](https://supabase.com/) for backend services
+- [Vite](https://vitejs.dev/) for fast development
+- [Tailwind CSS](https://tailwindcss.com/) for styling
 
-Simply open [Lovable](https://lovable.dev/projects/903bc010-3b13-461d-82dc-dbb6a23e1ae0) and click on Share -> Publish.
+## 📞 Support
 
-## Can I connect a custom domain to my Lovable project?
+If you have any questions or need help, please open an issue on GitHub.
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+**Built with ❤️ for healthcare professionals**
